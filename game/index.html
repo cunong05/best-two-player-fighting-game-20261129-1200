@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsoon Fists — a two-player fighting game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0d1a; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; font-family: system-ui, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #1b2a4a; cursor: pointer; }
+  #help { color: #9aa7c7; font-size: 13px; text-align: center; padding: 8px 12px 0; line-height: 1.5; }
+  #help b { color: #e8ecf7; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>Player 1 (Bayu):</b> A/D move · W jump · S crouch · F jab · G heavy · H bolt &nbsp;·&nbsp;
+    <b>Player 2 (Kirana):</b> ←/→ move · ↑ jump · ↓ crouch · , jab · . heavy · / bolt<br>
+    Hold away from your opponent to block. Low sweeps must be blocked crouching. Meter fills as you fight — spend 50 on a bolt.
+    C toggles a CPU for Player 2 · M mutes · R starts a rematch.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
